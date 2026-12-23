@@ -1,0 +1,80 @@
+{
+  "stem": "Screenshot_2026-12-23-08-51-37-038_com.tencent.m",
+  "created": "2026-12-23 19:39:46",
+  "analysis": {
+    "items": [
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#121213",
+        "score": 0.929,
+        "box": [
+          25,
+          116,
+          452,
+          640
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "skirt",
+        "name": "半身裙",
+        "color": "蓝色",
+        "hex": "#17161A",
+        "score": 0.83,
+        "box": [
+          136,
+          577,
+          280,
+          640
+        ],
+        "person_id": 1
+      }
+    ],
+    "palette": [
+      {
+        "color": "蓝色",
+        "count": 2,
+        "ratio": 1.0
+      }
+    ],
+    "harmony": {
+      "score": 82,
+      "scheme": "基础色/单色系",
+      "comment": "以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": false,
+      "missing": [
+        "鞋"
+      ],
+      "completeness": 64
+    },
+    "proportion": {
+      "label": "低腰/长上装",
+      "ratio": 0.88
+    },
+    "style": [
+      "上下装组合",
+      "冷色调"
+    ],
+    "mean_score": 0.879,
+    "overall": 77,
+    "summary": "识别到 2 件：上装(蓝色)、半身裙(蓝色)。 配色为基础色/单色系（82 分）：以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。 腰线约在整身纵向跨度的 88% 处，判为低腰/长上装。 风格标签：上下装组合、冷色调。 缺少可识别的鞋，可换一张更完整的全身照。 综合评分 77/100。"
+  },
+  "crops": [
+    {
+      "file": "01_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.929
+    },
+    {
+      "file": "02_skirt.jpg",
+      "label": "半身裙(蓝色)",
+      "score": 0.83
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "stem": "img-1784647063821570b515ccabc622c7f4f7f11a56ed48",
+  "created": "2026-12-23 19:39:18",
+  "analysis": {
+    "items": [
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "浅灰色",
+        "hex": "#A39DB5",
+        "score": 0.965,
+        "box": [
+          15,
+          209,
+          382,
+          480
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "浅灰色",
+        "hex": "#98A4BD",
+        "score": 0.914,
+        "box": [
+          0,
+          295,
+          113,
+          515
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "灰色",
+        "hex": "#897E89",
+        "score": 0.473,
+        "box": [
+          0,
+          427,
+          88,
+          491
+        ],
+        "person_id": 3
+      }
+    ],
+    "palette": [
+      {
+        "color": "浅灰色",
+        "count": 2,
+        "ratio": 0.667
+      },
+      {
+        "color": "灰色",
+        "count": 1,
+        "ratio": 0.333
+      }
+    ],
+    "harmony": {
+      "score": 76,
+      "scheme": "基础色/单色系",
+      "comment": "以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": false,
+      "missing": [
+        "鞋"
+      ],
+      "completeness": 64
+    },
+    "proportion": {
+      "label": "低腰/长上装",
+      "ratio": 0.773
+    },
+    "style": [
+      "上下装组合",
+      "黑白灰极简"
+    ],
+    "mean_score": 0.784,
+    "overall": 72,
+    "summary": "识别到 3 件：上装(浅灰色)、上装(浅灰色)、裤子(灰色)。 配色为基础色/单色系（76 分）：以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。 腰线约在整身纵向跨度的 77% 处，判为低腰/长上装。 风格标签：上下装组合、黑白灰极简。 缺少可识别的鞋，可换一张更完整的全身照。 综合评分 72/100。"
+  },
+  "crops": [
+    {
+      "file": "01_upper.jpg",
+      "label": "上装(浅灰色)",
+      "score": 0.965
+    },
+    {
+      "file": "02_upper.jpg",
+      "label": "上装(浅灰色)",
+      "score": 0.914
+    },
+    {
+      "file": "03_pants.jpg",
+      "label": "裤子(灰色)",
+      "score": 0.473
+    }
+  ]
+}

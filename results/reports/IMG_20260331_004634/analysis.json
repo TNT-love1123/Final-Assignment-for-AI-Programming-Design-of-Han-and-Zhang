@@ -1,0 +1,163 @@
+{
+  "stem": "IMG_20260331_004634",
+  "created": "2026-12-23 19:39:38",
+  "analysis": {
+    "items": [
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "红色",
+        "hex": "#661C1A",
+        "score": 0.82,
+        "box": [
+          73,
+          105,
+          413,
+          507
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "红色",
+        "hex": "#5B201F",
+        "score": 0.89,
+        "box": [
+          0,
+          181,
+          263,
+          490
+        ],
+        "person_id": 2
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#181516",
+        "score": 0.861,
+        "box": [
+          0,
+          458,
+          159,
+          577
+        ],
+        "person_id": 2
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#76798C",
+        "score": 0.949,
+        "box": [
+          346,
+          517,
+          441,
+          640
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "红色",
+        "hex": "#661814",
+        "score": 0.899,
+        "box": [
+          212,
+          202,
+          479,
+          561
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "dress",
+        "name": "连衣裙",
+        "color": "红色",
+        "hex": "#957C77",
+        "score": 0.671,
+        "box": [
+          123,
+          432,
+          338,
+          640
+        ],
+        "person_id": 4
+      }
+    ],
+    "palette": [
+      {
+        "color": "红色",
+        "count": 4,
+        "ratio": 0.667
+      },
+      {
+        "color": "蓝色",
+        "count": 2,
+        "ratio": 0.333
+      }
+    ],
+    "harmony": {
+      "score": 88,
+      "scheme": "三角/对比配色",
+      "comment": "中等色相差，有对比又不冲突，造型较有活力。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": false,
+      "missing": [
+        "鞋"
+      ],
+      "completeness": 64
+    },
+    "proportion": {
+      "label": "低腰/长上装",
+      "ratio": 0.66
+    },
+    "style": [
+      "一体式连衣裙",
+      "上下装组合",
+      "牛仔感",
+      "冷暖撞色"
+    ],
+    "mean_score": 0.848,
+    "overall": 79,
+    "summary": "识别到 6 件：上装(红色)、上装(红色)、裤子(蓝色)、裤子(蓝色)、上装(红色)、连衣裙(红色)。 配色为三角/对比配色（88 分）：中等色相差，有对比又不冲突，造型较有活力。 腰线约在整身纵向跨度的 66% 处，判为低腰/长上装。 风格标签：一体式连衣裙、上下装组合、牛仔感、冷暖撞色。 缺少可识别的鞋，可换一张更完整的全身照。 综合评分 79/100。"
+  },
+  "crops": [
+    {
+      "file": "01_upper.jpg",
+      "label": "上装(红色)",
+      "score": 0.82
+    },
+    {
+      "file": "02_upper.jpg",
+      "label": "上装(红色)",
+      "score": 0.89
+    },
+    {
+      "file": "03_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.861
+    },
+    {
+      "file": "04_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.949
+    },
+    {
+      "file": "05_upper.jpg",
+      "label": "上装(红色)",
+      "score": 0.899
+    },
+    {
+      "file": "06_dress.jpg",
+      "label": "连衣裙(红色)",
+      "score": 0.671
+    }
+  ]
+}

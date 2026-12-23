@@ -1,0 +1,440 @@
+{
+  "stem": "Screenshot_2026-12-23-08-52-07-904_com.tencent.m",
+  "created": "2026-12-23 19:40:00",
+  "analysis": {
+    "items": [
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#1C1A20",
+        "score": 0.869,
+        "box": [
+          47,
+          149,
+          158,
+          357
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#17161B",
+        "score": 0.778,
+        "box": [
+          35,
+          332,
+          126,
+          375
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#131216",
+        "score": 0.415,
+        "box": [
+          56,
+          345,
+          87,
+          376
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#1A1A1F",
+        "score": 0.846,
+        "box": [
+          467,
+          161,
+          572,
+          379
+        ],
+        "person_id": 2
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#1F1D22",
+        "score": 0.431,
+        "box": [
+          497,
+          352,
+          517,
+          376
+        ],
+        "person_id": 2
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#1E1D22",
+        "score": 0.878,
+        "box": [
+          257,
+          211,
+          366,
+          337
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#19181D",
+        "score": 0.796,
+        "box": [
+          259,
+          321,
+          364,
+          370
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#1D1D23",
+        "score": 0.45,
+        "box": [
+          275,
+          355,
+          300,
+          371
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#1F1E23",
+        "score": 0.789,
+        "box": [
+          121,
+          218,
+          226,
+          348
+        ],
+        "person_id": 4
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#131418",
+        "score": 0.459,
+        "box": [
+          131,
+          350,
+          155,
+          381
+        ],
+        "person_id": 4
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#202025",
+        "score": 0.828,
+        "box": [
+          191,
+          168,
+          296,
+          355
+        ],
+        "person_id": 5
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#16151A",
+        "score": 0.756,
+        "box": [
+          198,
+          332,
+          291,
+          364
+        ],
+        "person_id": 5
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#121319",
+        "score": 0.46,
+        "box": [
+          206,
+          346,
+          229,
+          369
+        ],
+        "person_id": 5
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#1F1E24",
+        "score": 0.944,
+        "box": [
+          72,
+          98,
+          164,
+          278
+        ],
+        "person_id": 6
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#17161B",
+        "score": 0.798,
+        "box": [
+          395,
+          158,
+          486,
+          343
+        ],
+        "person_id": 7
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#17161B",
+        "score": 0.545,
+        "box": [
+          397,
+          320,
+          467,
+          349
+        ],
+        "person_id": 7
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#101013",
+        "score": 0.452,
+        "box": [
+          447,
+          337,
+          469,
+          363
+        ],
+        "person_id": 7
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#151417",
+        "score": 0.378,
+        "box": [
+          412,
+          318,
+          447,
+          351
+        ],
+        "person_id": 7
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "蓝色",
+        "hex": "#1C1B20",
+        "score": 0.866,
+        "box": [
+          333,
+          199,
+          428,
+          327
+        ],
+        "person_id": 8
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "蓝色",
+        "hex": "#19181D",
+        "score": 0.717,
+        "box": [
+          333,
+          311,
+          422,
+          369
+        ],
+        "person_id": 8
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "蓝色",
+        "hex": "#14161C",
+        "score": 0.46,
+        "box": [
+          386,
+          338,
+          408,
+          365
+        ],
+        "person_id": 8
+      }
+    ],
+    "palette": [
+      {
+        "color": "蓝色",
+        "count": 21,
+        "ratio": 1.0
+      }
+    ],
+    "harmony": {
+      "score": 82,
+      "scheme": "基础色/单色系",
+      "comment": "以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": true,
+      "missing": [],
+      "completeness": 100
+    },
+    "proportion": {
+      "label": "低腰/长上装",
+      "ratio": 0.753
+    },
+    "style": [
+      "上下装组合",
+      "牛仔感",
+      "冷色调"
+    ],
+    "mean_score": 0.663,
+    "overall": 84,
+    "summary": "识别到 21 件：上装(蓝色)、裤子(蓝色)、鞋子(蓝色)、上装(蓝色)、裤子(蓝色)、上装(蓝色)、裤子(蓝色)、鞋子(蓝色)、上装(蓝色)、鞋子(蓝色)、上装(蓝色)、裤子(蓝色)、鞋子(蓝色)、上装(蓝色)、上装(蓝色)、裤子(蓝色)、鞋子(蓝色)、鞋子(蓝色)、上装(蓝色)、裤子(蓝色)、鞋子(蓝色)。 配色为基础色/单色系（82 分）：以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。 腰线约在整身纵向跨度的 75% 处，判为低腰/长上装。 风格标签：上下装组合、牛仔感、冷色调。 综合评分 84/100。"
+  },
+  "crops": [
+    {
+      "file": "01_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.869
+    },
+    {
+      "file": "02_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.778
+    },
+    {
+      "file": "03_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.415
+    },
+    {
+      "file": "04_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.846
+    },
+    {
+      "file": "05_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.431
+    },
+    {
+      "file": "06_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.878
+    },
+    {
+      "file": "07_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.796
+    },
+    {
+      "file": "08_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.45
+    },
+    {
+      "file": "09_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.789
+    },
+    {
+      "file": "10_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.459
+    },
+    {
+      "file": "11_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.828
+    },
+    {
+      "file": "12_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.756
+    },
+    {
+      "file": "13_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.46
+    },
+    {
+      "file": "14_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.944
+    },
+    {
+      "file": "15_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.798
+    },
+    {
+      "file": "16_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.545
+    },
+    {
+      "file": "17_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.452
+    },
+    {
+      "file": "18_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.378
+    },
+    {
+      "file": "19_upper.jpg",
+      "label": "上装(蓝色)",
+      "score": 0.866
+    },
+    {
+      "file": "20_pants.jpg",
+      "label": "裤子(蓝色)",
+      "score": 0.717
+    },
+    {
+      "file": "21_shoe.jpg",
+      "label": "鞋子(蓝色)",
+      "score": 0.46
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Runtime: Python 3.9 ~ 3.12, Windows / macOS / Linux
+# CPU is enough; install CUDA build of PyTorch if an NVIDIA GPU is available.
+
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python-headless>=4.8.0
+Pillow>=9.5.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# 服装解析（人体解析）模型所需依赖：
+# COCO / VOC 数据集没有“上装 / 裤子 / 连衣裙”等服装类别，
+# 服装检测必须依赖在人体解析数据上微调的 SegFormer 模型。
+transformers>=4.36.0
+safetensors>=0.4.0
+huggingface_hub>=0.20.0
+
+# 国内网络下载模型时可设置镜像（Windows PowerShell）：
+#   $env:HF_ENDPOINT="https://hf-mirror.com"

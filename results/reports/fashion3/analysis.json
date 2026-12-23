@@ -1,0 +1,102 @@
+{
+  "stem": "fashion3",
+  "created": "2026-12-23 19:39:07",
+  "analysis": {
+    "items": [
+      {
+        "category": "skirt",
+        "name": "半身裙",
+        "color": "棕色",
+        "hex": "#A57F66",
+        "score": 0.925,
+        "box": [
+          167,
+          457,
+          277,
+          578
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "白色",
+        "hex": "#CEC5C1",
+        "score": 0.906,
+        "box": [
+          165,
+          338,
+          278,
+          474
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "棕色",
+        "hex": "#261E1C",
+        "score": 0.455,
+        "box": [
+          248,
+          556,
+          276,
+          580
+        ],
+        "person_id": 1
+      }
+    ],
+    "palette": [
+      {
+        "color": "棕色",
+        "count": 2,
+        "ratio": 0.667
+      },
+      {
+        "color": "白色",
+        "count": 1,
+        "ratio": 0.333
+      }
+    ],
+    "harmony": {
+      "score": 82,
+      "scheme": "基础色/单色系",
+      "comment": "以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": true,
+      "missing": [],
+      "completeness": 100
+    },
+    "proportion": {
+      "label": "低腰/长上装",
+      "ratio": 0.492
+    },
+    "style": [
+      "上下装组合",
+      "暖色调"
+    ],
+    "mean_score": 0.762,
+    "overall": 87,
+    "summary": "识别到 3 件：半身裙(棕色)、上装(白色)、鞋子(棕色)。 配色为基础色/单色系（82 分）：以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。 腰线约在整身纵向跨度的 49% 处，判为低腰/长上装。 风格标签：上下装组合、暖色调。 综合评分 87/100。"
+  },
+  "crops": [
+    {
+      "file": "01_skirt.jpg",
+      "label": "半身裙(棕色)",
+      "score": 0.925
+    },
+    {
+      "file": "02_upper.jpg",
+      "label": "上装(白色)",
+      "score": 0.906
+    },
+    {
+      "file": "03_shoe.jpg",
+      "label": "鞋子(棕色)",
+      "score": 0.455
+    }
+  ]
+}

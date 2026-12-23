@@ -1,0 +1,108 @@
+{
+  "stem": "fashion1",
+  "created": "2026-12-23 19:39:01",
+  "analysis": {
+    "items": [
+      {
+        "category": "dress",
+        "name": "连衣裙",
+        "color": "紫色",
+        "hex": "#371B5D",
+        "score": 0.984,
+        "box": [
+          99,
+          182,
+          322,
+          622
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "hat",
+        "name": "帽子",
+        "color": "棕色",
+        "hex": "#DAB186",
+        "score": 0.875,
+        "box": [
+          183,
+          108,
+          292,
+          200
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "红色",
+        "hex": "#5D4D4A",
+        "score": 0.357,
+        "box": [
+          177,
+          602,
+          217,
+          626
+        ],
+        "person_id": 1
+      }
+    ],
+    "palette": [
+      {
+        "color": "紫色",
+        "count": 1,
+        "ratio": 0.333
+      },
+      {
+        "color": "棕色",
+        "count": 1,
+        "ratio": 0.333
+      },
+      {
+        "color": "红色",
+        "count": 1,
+        "ratio": 0.333
+      }
+    ],
+    "harmony": {
+      "score": 82,
+      "scheme": "三角/对比配色",
+      "comment": "中等色相差，有对比又不冲突，造型较有活力。 主色达到三种以上，建议保留一个主色作为视觉重心。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": true,
+      "missing": [],
+      "completeness": 100
+    },
+    "proportion": {
+      "label": "长款连衣裙",
+      "ratio": 0.991
+    },
+    "style": [
+      "一体式连衣裙",
+      "冷暖撞色",
+      "配饰点缀"
+    ],
+    "mean_score": 0.739,
+    "overall": 86,
+    "summary": "识别到 3 件：连衣裙(紫色)、帽子(棕色)、鞋子(红色)。 配色为三角/对比配色（82 分）：中等色相差，有对比又不冲突，造型较有活力。 主色达到三种以上，建议保留一个主色作为视觉重心。 裙摆几乎到脚踝，判为长款连衣裙。 风格标签：一体式连衣裙、冷暖撞色、配饰点缀。 综合评分 86/100。"
+  },
+  "crops": [
+    {
+      "file": "01_dress.jpg",
+      "label": "连衣裙(紫色)",
+      "score": 0.984
+    },
+    {
+      "file": "02_hat.jpg",
+      "label": "帽子(棕色)",
+      "score": 0.875
+    },
+    {
+      "file": "03_shoe.jpg",
+      "label": "鞋子(红色)",
+      "score": 0.357
+    }
+  ]
+}

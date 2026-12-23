@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>半小时微调 · 国内可用的 GPU 平台指南</title>
+<style>
+  :root{--bg:#f6f7f9;--card:#fff;--line:#e6e8ec;--ink:#1d2129;--sub:#6b7280;--accent:#1a73e8;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.7}
+  .wrap{max-width:920px;margin:0 auto;padding:32px 22px 60px}
+  h1{font-size:24px;margin:0 0 6px}
+  .meta{color:var(--sub);font-size:13px;margin-bottom:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+        padding:18px 20px;margin-bottom:16px;box-shadow:0 1px 3px rgba(16,24,40,.04)}
+  h2{font-size:17px;margin:0 0 10px;display:flex;align-items:center;gap:8px}
+  h3{font-size:15px;margin:18px 0 8px}
+  .num{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--accent);
+       color:#fff;font-size:13px;align-items:center;justify-content:center;flex:none}
+  .badge{font-size:12px;font-weight:400;color:#0b7a4b;background:#e8f8f0;border:1px solid #b7ebd2;
+         border-radius:20px;padding:1px 10px;margin-left:6px}
+  .badge.warn{color:#8a5b00;background:#fff6e5;border-color:#f3d8a3}
+  .time{margin-left:auto;font-size:12px;color:var(--sub);font-weight:400}
+  ol,ul{margin:8px 0 0;padding-left:20px}
+  li{margin:4px 0}
+  code{background:#f2f4f7;border-radius:5px;padding:1px 6px;font-family:Consolas,monospace;font-size:13px}
+  .cmd{position:relative;background:#0f172a;color:#e6edf3;border-radius:9px;
+       padding:12px 46px 12px 14px;margin:8px 0;overflow-x:auto}
+  .cmd code{background:transparent;color:inherit;padding:0;font-size:13px;white-space:pre}
+  .copy{position:absolute;top:8px;right:8px;border:1px solid #334155;background:#1e293b;color:#cbd5e1;
+        border-radius:6px;font-size:12px;padding:3px 9px;cursor:pointer}
+  .copy:hover{background:#334155}
+  .tip{border-left:3px solid #f0b429;background:#fffbf0;padding:10px 14px;border-radius:0 8px 8px 0;
+       font-size:14px;margin-top:12px}
+  .ok{border-left-color:#22b573;background:#f2fbf7}
+  .err{border-left-color:#e5484d;background:#fff5f5}
+  a{color:var(--accent)}
+  table{border-collapse:collapse;width:100%;font-size:14px;margin-top:8px}
+  th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+  th{background:#fafbfc;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>半小时微调 SegFormer · 国内可用 GPU 平台</h1>
+  <div class="meta">项目：时尚图像服装检测与解析演示系统 · 命令均可一键复制</div>
+
+  <div class="card">
+    <h2>先看这里：Colab 在国内基本打不开</h2>
+    <div class="tip err">
+      你截图的 <code>无法加载 Colab / CustomError: User canceled at new uL (ssl.gstatic.com/collaboratory-…)</code>
+      是网络层被拦，不是账号或浏览器问题，重试也没用。换下面三个平台之一，流程一模一样。
+    </div>
+    <table>
+      <tr><th>平台</th><th>可用性</th><th>费用</th><th>推荐度</th></tr>
+      <tr><td><b>百度 AI Studio（飞桨）</b><br>aistudio.baidu.com</td><td>国内直连，PyTorch/CUDA 环境现成</td><td>注册即送免费算力点，V100 免费</td><td>★★★★★ 首选</td></tr>
+      <tr><td><b>Kaggle</b><br>kaggle.com</td><td>国内多数能直连，偶尔慢</td><td>每周 30 小时 T4/P100 免费</td><td>★★★★ 备选（要手机验证）</td></tr>
+      <tr><td><b>AutoDL / 恒源云</b></td><td>国内直连，JupyterLab/SSH</td><td>付费，几元/小时（3090 约 1.5 元/时）</td><td>★★★★ 最省事，不排队</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>0 号方案：不训练也能提精度（已经做好了）</h2>
+    <div class="tip ok">
+      本项目已默认开启 <b>测试时增强 TTA</b>（原图 + 水平翻转各推理一次，概率图平均），
+      在 ATR 验证集上 mIoU 从 <b>0.584 提到 0.603</b>，代价是耗时约 2 倍；另加了一条腰带专项校验，
+      15 张演示图总框数 <b>91 → 89</b>（去掉 2 个海报假腰带）。这一项<b>不需要 GPU、不需要训练</b>，
+      直接跑现在这版即可。<br>
+      关闭方法：命令行加 <code>--no-tta</code>；界面版保持默认（开启）即可。
+    </div>
+    <div class="tip">如果你只是要交作业/答辩，用这一版就够；下面 A/B/C 三个平台是“想再刷 1~3 个点 mIoU”的进阶路线，不是必须。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">A</span>百度 AI Studio<span class="badge warn">已确认无 PyTorch</span><span class="time">这条路走不通</span></h2>
+    <div class="tip err">
+      你截图的弹窗已经说明问题：即使把「Notebook 版本」切到 <b>AI Studio 经典版</b>，
+      「项目框架 → 通用框架」里也只有 <code>PaddlePaddle 2.0.2 / 2.1.2 / 2.2.2 / 2.3.2 / 2.4.0</code>，
+      没有 PyTorch（旁边的「异构算力框架」是灰的，要另外申请）。本项目是 <b>PyTorch</b> 代码，
+      所以这个弹窗不用再折腾了，换下面的 B 方案。
+    </div>
+    <div class="tip">如果一定要留在 AI Studio：只能在 Notebook 里自己 <code>!pip install torch</code> 装 PyTorch，
+      经典版镜像与飞桨环境耦合，装完常和 CUDA 版本打架，比 Kaggle 折腾得多，作业时间紧不推荐。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">B</span>魔搭 ModelScope<span class="badge">国内秒开 · 免费 GPU</span><span class="time">约 30 分钟跑完</span></h2>
+    <div class="tip ok">实测这台电脑访问 <code>modelscope.cn</code> 552ms 打开、<code>autodl.com</code> 106ms 打开，都是国内直连，不需要任何代理。</div>
+    <ol>
+      <li><a href="https://www.modelscope.cn/my/mynotebook" target="_blank">modelscope.cn/my/mynotebook</a> → 手机号注册/登录。</li>
+      <li>首次启动实例时按提示 <b>绑定阿里云账号并完成实名认证</b>（不实名点启动会提示）。</li>
+      <li>免费实例里选 <b>GPU 环境（24G 显存，36 小时额度）</b>，点「启动」，等状态变成运行中。</li>
+      <li>进入 JupyterLab，把 <code>训练Notebook_通用.ipynb</code> 拖到左侧文件树 <code>/mnt/workspace</code> 下并打开。</li>
+      <li>顶部 <b>Run All</b>，25~30 分钟后 <code>/mnt/workspace/segformer_b3_ft.zip</code> 就能右键下载。</li>
+    </ol>
+    <div class="tip err">魔搭只有 <code>/mnt/workspace</code> 下的文件会持久保存，其他路径<b>关机就清空</b>——所以 Notebook 里已经把工作目录自动设成它，别改。</div>
+    <div class="tip">Notebook 会自动打印<b>训练前基线 mIoU</b> 和每 epoch 的 mIoU，答辩时正好当"微调前后对比"的证据。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">B′</span>Kaggle<span class="badge warn">国内时快时慢</span></h2>
+    <div class="tip">同一个 <code>训练Notebook_通用.ipynb</code> 在 Kaggle 也能直接跑：Create → Notebook → Settings 里 Accelerator 选 <b>GPU T4 x2</b>、Internet 选 On → File → Import Notebook → Run All。需要先做手机验证，否则 GPU 是灰的。</div>
+    <div class="tip ok">页面打不开就跳过，用上面的魔搭；两条路的产物完全一样。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">C</span>AutoDL<span class="badge warn">付费 · 最省事</span></h2>
+    <ol>
+      <li><a href="https://www.autodl.com" target="_blank">autodl.com</a> 注册充值（10 元够跑好几次）→ 租一台 <b>RTX 3090 / 4090</b>，镜像选 <b>PyTorch 2.x + CUDA 12</b>。</li>
+      <li>实例开机 → JupyterLab → 上传 zip → 打开终端执行同样的四条命令。</li>
+    </ol>
+    <div class="cmd"><button class="copy">复制</button><code>cd /root/autodl-tmp &amp;&amp; unzip -qo fashion-detector-parser-最新版.zip
+cd fashion-detector-parser
+pip install -q -r requirements.txt pyarrow -i https://pypi.tuna.tsinghua.edu.cn/simple
+export HF_ENDPOINT=https://hf-mirror.com
+python prepare_dataset.py --out data/atr --max-samples 800 --val-samples 80
+python finetune.py --data-dir data/atr --epochs 2 --batch-size 4 --crop-size 384 --out weights/segformer_b3_ft</code></div>
+    <div class="tip">跑完在 JupyterLab 文件树里右键 <code>weights/segformer_b3_ft</code> → Download 打包下载。用完记得关机，否则按小时计费。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">D</span>权重拿回本地怎么用</h2>
+    <div class="cmd"><button class="copy">复制</button><code># 解压到项目根目录，得到 weights/segformer_b3_ft/{config.json,model.safetensors,preprocessor_config.json}
+python main.py --input examples --output results --garment-model weights/segformer_b3_ft</code></div>
+    <div class="tip">想看精度有没有真提升：先跑一次默认模型记下 <code>results</code> 里的检测框，再换权重跑一次，对比同一张图框的位置和数量。</div>
+  </div>
+
+  <div class="card">
+    <h2>先花 40 秒验证环境（可选）</h2>
+    <div class="cmd"><button class="copy">复制</button><code>python prepare_dataset.py --out data/tiny --max-samples 20 --val-samples 8
+python finetune.py --data-dir data/tiny --out /tmp/ft_test --epochs 1 \
+    --batch-size 1 --crop-size 256 --limit-steps 2 --workers 0 --device cpu</code></div>
+    <div class="tip ok">已在本地验证：标签 0~17 全覆盖、原版权重 mIoU≈0.61、训练/评估/保存/回读全通。</div>
+  </div>
+
+  <div class="card">
+    <h2>预期与提醒</h2>
+    <table>
+      <tr><th>配置</th><th>训练用时</th><th>预期 mIoU 提升</th></tr>
+      <tr><td>800 张 × 2 epoch（本页方案）</td><td>约 12 分钟（V100/T4）</td><td>+1~3 点</td></tr>
+      <tr><td>1.7 万张 × 8 epoch（全量）</td><td>1.5~2 小时</td><td>+3~8 点</td></tr>
+    </table>
+    <div class="tip">无论哪个平台，第 4 步之前先确认 GPU 已生效（<code>nvidia-smi</code> 有输出），否则会退化成 CPU 训练，慢到没法等。</div>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.copy').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var code = btn.parentElement.querySelector('code').innerText;
+    navigator.clipboard.writeText(code).then(function () {
+      btn.textContent = '已复制';
+      setTimeout(function () { btn.textContent = '复制'; }, 1200);
+    });
+  });
+});
+</script>
+</body>
+</html>

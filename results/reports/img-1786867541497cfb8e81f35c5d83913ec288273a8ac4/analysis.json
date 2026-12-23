@@ -1,0 +1,61 @@
+{
+  "stem": "img-1786867541497cfb8e81f35c5d83913ec288273a8ac4",
+  "created": "2026-12-23 19:39:31",
+  "analysis": {
+    "items": [
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "白色",
+        "hex": "#EAE2E9",
+        "score": 0.931,
+        "box": [
+          91,
+          170,
+          397,
+          527
+        ],
+        "person_id": 1
+      }
+    ],
+    "palette": [
+      {
+        "color": "白色",
+        "count": 1,
+        "ratio": 1.0
+      }
+    ],
+    "harmony": {
+      "score": 76,
+      "scheme": "基础色/单色系",
+      "comment": "以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": false,
+      "鞋": false,
+      "missing": [
+        "下装",
+        "鞋"
+      ],
+      "completeness": 30
+    },
+    "proportion": {
+      "label": "长款连衣裙",
+      "ratio": 1.0
+    },
+    "style": [
+      "黑白灰极简"
+    ],
+    "mean_score": 0.931,
+    "overall": 64,
+    "summary": "识别到 1 件：上装(白色)。 配色为基础色/单色系（76 分）：以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。 裙摆几乎到脚踝，判为长款连衣裙。 风格标签：黑白灰极简。 缺少可识别的下装、鞋，可换一张更完整的全身照。 综合评分 64/100。"
+  },
+  "crops": [
+    {
+      "file": "01_upper.jpg",
+      "label": "上装(白色)",
+      "score": 0.931
+    }
+  ]
+}

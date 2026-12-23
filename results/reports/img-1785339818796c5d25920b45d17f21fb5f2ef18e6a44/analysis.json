@@ -1,0 +1,260 @@
+{
+  "stem": "img-1785339818796c5d25920b45d17f21fb5f2ef18e6a44",
+  "created": "2026-12-23 19:39:27",
+  "analysis": {
+    "items": [
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "白色",
+        "hex": "#E7EBF1",
+        "score": 0.777,
+        "box": [
+          52,
+          84,
+          323,
+          358
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "黑色",
+        "hex": "#272325",
+        "score": 0.391,
+        "box": [
+          291,
+          325,
+          323,
+          360
+        ],
+        "person_id": 1
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "白色",
+        "hex": "#E3E7EE",
+        "score": 0.807,
+        "box": [
+          138,
+          186,
+          475,
+          349
+        ],
+        "person_id": 2
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "黑色",
+        "hex": "#232225",
+        "score": 0.363,
+        "box": [
+          147,
+          375,
+          198,
+          420
+        ],
+        "person_id": 2
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "白色",
+        "hex": "#D6D3DD",
+        "score": 0.835,
+        "box": [
+          369,
+          73,
+          589,
+          307
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "红色",
+        "hex": "#2B2420",
+        "score": 0.476,
+        "box": [
+          543,
+          266,
+          615,
+          308
+        ],
+        "person_id": 3
+      },
+      {
+        "category": "pants",
+        "name": "裤子",
+        "color": "白色",
+        "hex": "#E5E7E5",
+        "score": 0.825,
+        "box": [
+          359,
+          379,
+          472,
+          445
+        ],
+        "person_id": 4
+      },
+      {
+        "category": "upper",
+        "name": "上装",
+        "color": "白色",
+        "hex": "#D6D1D6",
+        "score": 0.813,
+        "box": [
+          356,
+          151,
+          548,
+          411
+        ],
+        "person_id": 4
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "红色",
+        "hex": "#241B18",
+        "score": 0.471,
+        "box": [
+          493,
+          413,
+          557,
+          456
+        ],
+        "person_id": 4
+      },
+      {
+        "category": "shoe",
+        "name": "鞋子",
+        "color": "黑色",
+        "hex": "#2B2628",
+        "score": 0.455,
+        "box": [
+          385,
+          438,
+          481,
+          479
+        ],
+        "person_id": 4
+      },
+      {
+        "category": "dress",
+        "name": "连衣裙",
+        "color": "白色",
+        "hex": "#EBEBED",
+        "score": 0.809,
+        "box": [
+          299,
+          0,
+          455,
+          195
+        ],
+        "person_id": 5
+      }
+    ],
+    "palette": [
+      {
+        "color": "白色",
+        "count": 6,
+        "ratio": 0.545
+      },
+      {
+        "color": "黑色",
+        "count": 3,
+        "ratio": 0.273
+      },
+      {
+        "color": "红色",
+        "count": 2,
+        "ratio": 0.182
+      }
+    ],
+    "harmony": {
+      "score": 82,
+      "scheme": "基础色/单色系",
+      "comment": "以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。"
+    },
+    "structure": {
+      "上装": true,
+      "下装": true,
+      "鞋": true,
+      "missing": [],
+      "completeness": 100
+    },
+    "proportion": {
+      "label": "低腰/长上装",
+      "ratio": 0.791
+    },
+    "style": [
+      "一体式连衣裙",
+      "上下装组合",
+      "暖色调"
+    ],
+    "mean_score": 0.638,
+    "overall": 84,
+    "summary": "识别到 11 件：上装(白色)、鞋子(黑色)、上装(白色)、鞋子(黑色)、上装(白色)、鞋子(红色)、裤子(白色)、上装(白色)、鞋子(红色)、鞋子(黑色)、连衣裙(白色)。 配色为基础色/单色系（82 分）：以黑、白、灰或单一主色为主，安全百搭，适合日常通勤。 腰线约在整身纵向跨度的 79% 处，判为低腰/长上装。 风格标签：一体式连衣裙、上下装组合、暖色调。 综合评分 84/100。"
+  },
+  "crops": [
+    {
+      "file": "01_upper.jpg",
+      "label": "上装(白色)",
+      "score": 0.777
+    },
+    {
+      "file": "02_shoe.jpg",
+      "label": "鞋子(黑色)",
+      "score": 0.391
+    },
+    {
+      "file": "03_upper.jpg",
+      "label": "上装(白色)",
+      "score": 0.807
+    },
+    {
+      "file": "04_shoe.jpg",
+      "label": "鞋子(黑色)",
+      "score": 0.363
+    },
+    {
+      "file": "05_upper.jpg",
+      "label": "上装(白色)",
+      "score": 0.835
+    },
+    {
+      "file": "06_shoe.jpg",
+      "label": "鞋子(红色)",
+      "score": 0.476
+    },
+    {
+      "file": "07_pants.jpg",
+      "label": "裤子(白色)",
+      "score": 0.825
+    },
+    {
+      "file": "08_upper.jpg",
+      "label": "上装(白色)",
+      "score": 0.813
+    },
+    {
+      "file": "09_shoe.jpg",
+      "label": "鞋子(红色)",
+      "score": 0.471
+    },
+    {
+      "file": "10_shoe.jpg",
+      "label": "鞋子(黑色)",
+      "score": 0.455
+    },
+    {
+      "file": "11_dress.jpg",
+      "label": "连衣裙(白色)",
+      "score": 0.809
+    }
+  ]
+}
