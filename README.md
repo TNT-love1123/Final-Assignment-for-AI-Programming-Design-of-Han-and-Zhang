@@ -141,7 +141,7 @@ python main.py --input examples --output results --score-thresh 0.6 --no-tta
 ```
 
 > 首次运行会自动下载预训练权重：Faster R-CNN 约 160 MB（torchvision 下载），
-> SegFormer-B3 clothes 约 440 MB（Hugging Face 下载），之后缓存本地。
+> SegFormer-B3 clothes 约 180 MB（Hugging Face 下载），之后缓存本地。
 >
 > 国内网络较慢时先设镜像：
 >
